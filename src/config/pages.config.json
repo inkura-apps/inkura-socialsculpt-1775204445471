@@ -1,0 +1,467 @@
+{
+  "page_1": [
+    {
+      "type": "hero",
+      "heading": "Effortless Social Media Management for Small Businesses",
+      "subtext": "Leverage AI-powered insights to create and manage engaging social content, so you can focus on growing your business.",
+      "button_text": "Get Started Now",
+      "interactions": [
+        {
+          "trigger": "click",
+          "action": "show_modal",
+          "modal": {
+            "heading": "Get started — it's free",
+            "body": "Create your account to start generating content.",
+            "fields": [
+              {
+                "name": "email",
+                "label": "Email address",
+                "type": "email",
+                "required": true
+              }
+            ],
+            "submit_label": "Create Account",
+            "success_message": "Welcome! Check your email to get started."
+          }
+        }
+      ]
+    },
+    {
+      "type": "card_grid",
+      "heading": "Transform Your Social Media Strategy",
+      "subtext": "Discover how our tool can simplify your social media presence.",
+      "button_text": "",
+      "items": [
+        "AI-Driven Content Ideas",
+        "Automated Post Scheduling",
+        "Customizable Visuals & Hashtags"
+      ]
+    },
+    {
+      "type": "testimonials",
+      "heading": "What Our Users Are Saying",
+      "subtext": "Join the community of small business owners benefiting from our tool.",
+      "button_text": "",
+      "items": [
+        "\"An absolute game-changer! My social media has never looked this good.\" - Sarah, Boutique Owner",
+        "\"It feels like I have a social media coordinator on my team.\" - Mark, Café Proprietor"
+      ]
+    },
+    {
+      "type": "footer",
+      "heading": "SocialSculpt",
+      "subtext": "© 2026 SocialSculpt. All rights reserved.",
+      "items": [
+        "Home",
+        "Dashboard"
+      ]
+    }
+  ],
+  "page_1_1": [
+    {
+      "type": "pricing",
+      "heading": "Choose the Right Plan for Your Business Needs",
+      "subtext": "Our flexible pricing plans are designed to suit the varying needs of small business owners. Whether you're just starting out or looking to expand your social media reach, we have a plan for you.",
+      "button_text": "Get Started",
+      "items": [
+        "Basic Plan: Ideal for startups needing a simple social media presence.",
+        "Pro Plan: For growing businesses wanting to enhance their engagement and visibility.",
+        "Premium Plan: Comprehensive solution for businesses focused on maximizing social media impact."
+      ],
+      "interactions": [
+        {
+          "trigger": "click",
+          "action": "show_confirmation",
+          "message": "Great choice! In the live version, this would take you to checkout."
+        }
+      ]
+    },
+    {
+      "type": "footer",
+      "heading": "SocialSculpt",
+      "subtext": "© 2026 SocialSculpt. All rights reserved.",
+      "items": [
+        "Home",
+        "Dashboard"
+      ]
+    }
+  ],
+  "page_1_2": [
+    {
+      "type": "hero",
+      "heading": "Revolutionize Your Social Media Strategy",
+      "subtext": "Discover how the Automated Social Content Creator can streamline your social media management with AI-driven insights and ease-of-use for small business owners.",
+      "button_text": "Get Started",
+      "interactions": [
+        {
+          "trigger": "click",
+          "action": "show_modal",
+          "modal": {
+            "heading": "Get started — it's free",
+            "body": "Create your account to start generating content.",
+            "fields": [
+              {
+                "name": "email",
+                "label": "Email address",
+                "type": "email",
+                "required": true
+              }
+            ],
+            "submit_label": "Create Account",
+            "success_message": "Welcome! Check your email to get started."
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "AI-Powered Content Generation",
+      "subtext": "Unlock a wealth of content ideas specifically tailored to your industry. Our AI analyzes seasonal trends and audience preferences, ensuring your messages resonate and engage effectively.",
+      "button_text": "Learn More"
+    },
+    {
+      "type": "cta",
+      "heading": "Explore AI Content Ideas",
+      "subtext": "See firsthand how our AI generates personalized content strategies for your business.",
+      "button_text": "Learn More",
+      "interactions": [
+        {
+          "trigger": "click",
+          "action": "show_confirmation",
+          "message": "Thanks! We'll be in touch."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Simplified Post Scheduling",
+      "subtext": "Effortlessly plan and execute your social media strategy with our intuitive scheduling dashboard. Set your content calendar up in advance, allowing you to focus on other vital aspects of your business.",
+      "button_text": "Learn More"
+    },
+    {
+      "type": "cta",
+      "heading": "Take Control of Your Posting Schedule",
+      "subtext": "Organize and automate your posts across major platforms seamlessly.",
+      "button_text": "Get Started",
+      "interactions": [
+        {
+          "trigger": "click",
+          "action": "show_modal",
+          "modal": {
+            "heading": "Get Started",
+            "body": "Create your free account to get started.",
+            "fields": [
+              {
+                "name": "email",
+                "label": "Email address",
+                "type": "email",
+                "required": true
+              }
+            ],
+            "submit_label": "Get Started",
+            "success_message": "Welcome! Check your email to get started."
+          }
+        }
+      ]
+    },
+    {
+      "type": "footer",
+      "heading": "SocialSculpt",
+      "subtext": "© 2026 SocialSculpt. All rights reserved.",
+      "items": [
+        "Home",
+        "Dashboard"
+      ]
+    }
+  ],
+  "page_1_3": [
+    {
+      "type": "text",
+      "heading": "Empowering Small Business Owners",
+      "subtext": "At SocialSculpt, we are dedicated to simplifying social media management for small business owners. Our mission is to harness the power of AI and innovative automation to relieve the burden of content creation, allowing entrepreneurs to focus on growth and customer satisfaction. We value agility, creativity, and a customer-first approach, ensuring our solutions adapt to the ever-changing digital landscape.",
+      "button_text": "Learn More"
+    },
+    {
+      "type": "card_grid",
+      "heading": "Meet Our Passionate Team",
+      "subtext": "Our diverse team combines expertise in technology, marketing, and customer relations to build solutions tailored for you.",
+      "items": [
+        "John Doe - Founder & CEO",
+        "Jane Smith - Chief Marketing Officer",
+        "Alice Johnson - Lead Developer"
+      ]
+    },
+    {
+      "type": "footer",
+      "heading": "SocialSculpt",
+      "subtext": "© 2026 SocialSculpt. All rights reserved.",
+      "items": [
+        "Home",
+        "Dashboard"
+      ]
+    }
+  ],
+  "page_1_4": [
+    {
+      "type": "form",
+      "heading": "Get in Touch with Us",
+      "subtext": "Have questions about our Automated Social Content Creator? We're here to help. Fill out the form below, and our team will get back to you shortly.",
+      "button_text": "Submit Inquiry",
+      "fields": [
+        "Name",
+        "Email Address",
+        "Subject",
+        "Message"
+      ],
+      "interactions": [
+        {
+          "trigger": "submit",
+          "action": "show_confirmation",
+          "message": "Submitted successfully!",
+          "clear_form": true
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Our Location",
+      "subtext": "Visit our headquarters located in the heart of downtown. We welcome you to stop by or reach out via phone or email.",
+      "button_text": "Learn More",
+      "items": [
+        "123 Innovation Drive, Suite 456, Tech City, TX 78901",
+        "Phone: (123) 456-7890",
+        "Email: support@socontentcreator.com"
+      ]
+    },
+    {
+      "type": "footer",
+      "heading": "SocialSculpt",
+      "subtext": "© 2026 SocialSculpt. All rights reserved.",
+      "items": [
+        "Home",
+        "Dashboard"
+      ]
+    }
+  ],
+  "page_1_5": [
+    {
+      "type": "list",
+      "heading": "Frequently Asked Questions",
+      "subtext": "Get answers to some of the most commonly asked questions about using the Automated Social Content Creator and how it can help streamline your social media management.",
+      "button_text": "Learn More",
+      "items": [
+        "How does the AI generate relevant content ideas?",
+        "What social media platforms are supported?",
+        "Can I customize the generated content before posting?"
+      ],
+      "interactions": [
+        {
+          "trigger": "click",
+          "action": "toggle"
+        }
+      ]
+    },
+    {
+      "type": "footer",
+      "heading": "SocialSculpt",
+      "subtext": "© 2026 SocialSculpt. All rights reserved.",
+      "items": [
+        "Home",
+        "Dashboard"
+      ]
+    }
+  ],
+  "page_1_6": [
+    {
+      "type": "list",
+      "heading": "Stay Ahead with Our Latest Tips & Strategies",
+      "subtext": "Explore our latest articles designed to help you master the art of social media management and boost your business's online presence. From crafting compelling content to effective scheduling techniques, our blog covers it all.",
+      "button_text": "",
+      "items": [
+        "Maximizing Social Media Impact with Minimal Effort",
+        "Understanding Your Audience: Key Strategies for Engagement",
+        "Streamlining Content Creation: Tips for Better Post Scheduling"
+      ],
+      "interactions": [
+        {
+          "trigger": "click",
+          "action": "toggle"
+        }
+      ]
+    },
+    {
+      "type": "footer",
+      "heading": "SocialSculpt",
+      "subtext": "© 2026 SocialSculpt. All rights reserved.",
+      "items": [
+        "Home",
+        "Dashboard"
+      ]
+    }
+  ],
+  "page_2": [
+    {
+      "type": "list",
+      "heading": "Tailored Content Ideas",
+      "subtext": "Discover personalized content suggestions that resonate with your target audience, inspired by industry trends and seasonal events.",
+      "button_text": "View More",
+      "items": [
+        "Spring Product Launch Inspirations",
+        "Engaging Holiday Campaigns",
+        "Behind-the-Scenes Story Ideas"
+      ],
+      "interactions": [
+        {
+          "trigger": "click",
+          "action": "toggle"
+        }
+      ]
+    },
+    {
+      "type": "chart",
+      "heading": "Your Content Calendar",
+      "subtext": "Keep track of your social media posts with our easy scheduling tool. Drag and drop to organize your upcoming content effortlessly.",
+      "button_text": "Add New Post"
+    },
+    {
+      "type": "form",
+      "heading": "Connect Your Platforms",
+      "subtext": "Seamlessly manage multiple social media accounts in one place. Integrate your profiles and streamline your operations.",
+      "button_text": "Link Accounts",
+      "fields": [
+        "Facebook Account",
+        "Instagram Account",
+        "Twitter Handle"
+      ],
+      "interactions": [
+        {
+          "trigger": "submit",
+          "action": "show_confirmation",
+          "message": "Submitted successfully!",
+          "clear_form": true
+        }
+      ]
+    },
+    {
+      "type": "footer",
+      "heading": "SocialSculpt",
+      "subtext": "© 2026 SocialSculpt. All rights reserved.",
+      "items": [
+        "Home",
+        "Dashboard"
+      ]
+    }
+  ],
+  "page_2_1": [
+    {
+      "type": "list",
+      "heading": "Review Pending Social Media Posts",
+      "subtext": "Below is a list of AI-generated content tailored to your business needs. Please review and approve each post to keep your social media presence consistent and engaging.",
+      "button_text": "Approve Post",
+      "items": [
+        "Instagram Post: 'Boost Your Home Comfort - Top Tips for a Cozy Winter'",
+        "Facebook Update: 'Join Our Weekend Sale! Limited Time Offers Await'",
+        "Twitter Remark: 'Quick Cleaning Hacks for Busy Moms on the Go'"
+      ],
+      "interactions": [
+        {
+          "trigger": "click",
+          "action": "toggle"
+        }
+      ]
+    },
+    {
+      "type": "footer",
+      "heading": "SocialSculpt",
+      "subtext": "© 2026 SocialSculpt. All rights reserved.",
+      "items": [
+        "Home",
+        "Dashboard"
+      ]
+    }
+  ],
+  "page_2_2": [
+    {
+      "type": "chart",
+      "heading": "Track Your Engagement",
+      "subtext": "Visualize how users engage with your social media posts over time. Analyze key metrics like likes, shares, comments, and follower growth across platforms.",
+      "button_text": "View Detailed Graphs"
+    },
+    {
+      "type": "list",
+      "heading": "In-Depth Performance Analysis",
+      "subtext": "Access comprehensive reports detailing the performance of each post. Understand what resonates with your audience and optimize your content strategy.",
+      "button_text": "Download Full Report",
+      "items": [
+        "Sign up and get started",
+        "Configure your settings",
+        "Launch and grow"
+      ],
+      "interactions": [
+        {
+          "trigger": "click",
+          "action": "toggle"
+        }
+      ]
+    },
+    {
+      "type": "footer",
+      "heading": "SocialSculpt",
+      "subtext": "© 2026 SocialSculpt. All rights reserved.",
+      "items": [
+        "Home",
+        "Dashboard"
+      ]
+    }
+  ],
+  "page_2_3": [
+    {
+      "type": "form",
+      "heading": "Edit Your Profile",
+      "subtext": "Update your personal information and ensure your profile is always current to improve personalization.",
+      "button_text": "Save Changes",
+      "fields": [
+        "Name",
+        "Email Address",
+        "Business Name",
+        "Profile Picture"
+      ],
+      "interactions": [
+        {
+          "trigger": "submit",
+          "action": "show_confirmation",
+          "message": "Submitted successfully!",
+          "clear_form": true
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "heading": "Set Your Notification Preferences",
+      "subtext": "Choose how you'd like to be notified about new content ideas, scheduling updates, and social media engagement metrics.",
+      "button_text": "Update Preferences",
+      "fields": [
+        "Email Notifications",
+        "SMS Alerts",
+        "Push Notifications"
+      ],
+      "interactions": [
+        {
+          "trigger": "submit",
+          "action": "show_confirmation",
+          "message": "Submitted successfully!",
+          "clear_form": true
+        }
+      ]
+    },
+    {
+      "type": "footer",
+      "heading": "SocialSculpt",
+      "subtext": "© 2026 SocialSculpt. All rights reserved.",
+      "items": [
+        "Home",
+        "Dashboard"
+      ]
+    }
+  ]
+}

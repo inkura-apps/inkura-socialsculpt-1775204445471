@@ -1,0 +1,73 @@
+{
+  "app_name": "SocialSculpt",
+  "pages": [
+    {
+      "id": "page_1",
+      "name": "Home",
+      "path": "/",
+      "children": [
+        {
+          "id": "page_1_1",
+          "name": "Pricing",
+          "path": "/pricing",
+          "children": []
+        },
+        {
+          "id": "page_1_2",
+          "name": "Features",
+          "path": "/features",
+          "children": []
+        },
+        {
+          "id": "page_1_3",
+          "name": "About Us",
+          "path": "/about-us",
+          "children": []
+        },
+        {
+          "id": "page_1_4",
+          "name": "Contact",
+          "path": "/contact",
+          "children": []
+        },
+        {
+          "id": "page_1_5",
+          "name": "FAQ",
+          "path": "/faq",
+          "children": []
+        },
+        {
+          "id": "page_1_6",
+          "name": "Blog",
+          "path": "/blog",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "page_2",
+      "name": "Dashboard",
+      "path": "/dashboard",
+      "children": [
+        {
+          "id": "page_2_1",
+          "name": "Content Approval",
+          "path": "/dashboard/content-approval",
+          "children": []
+        },
+        {
+          "id": "page_2_2",
+          "name": "Analytics",
+          "path": "/dashboard/analytics",
+          "children": []
+        },
+        {
+          "id": "page_2_3",
+          "name": "Settings",
+          "path": "/dashboard/settings",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

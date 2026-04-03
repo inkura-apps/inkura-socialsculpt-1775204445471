@@ -1,0 +1,26 @@
+{
+  "logo_url": null,
+  "palette": {
+    "primary": "#c53030",
+    "secondary": "#f56565",
+    "accent": "#fbd38d",
+    "background": "#fffaf0",
+    "text": "#1e293b",
+    "text_muted": "#64748b",
+    "surface": "#ffffff",
+    "border": "#e2e8f0",
+    "text_on_surface": "#1e293b",
+    "text_muted_on_surface": "#64748b",
+    "text_on_accent": "#1e293b"
+  },
+  "fonts": {
+    "heading": "Inter",
+    "body": "Inter"
+  },
+  "density": {
+    "section_padding": "6rem",
+    "element_gap": "2rem",
+    "border_radius": "1rem",
+    "container_max_width": "1200px"
+  }
+}
